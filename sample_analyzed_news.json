@@ -1,0 +1,66 @@
+[
+  {
+    "source": "ForexLive",
+    "headline": "Fed holds rates steady, signals possible September cut as inflation cools",
+    "link": "https://www.forexlive.com/news/fed-holds-rates-steady-example",
+    "published": "Fri, 08 Aug 2026 18:00:00 GMT",
+    "extraction_source": "direct",
+    "text": "The Federal Reserve kept its benchmark interest rate unchanged...",
+    "analysis": {
+      "currency_pair": "EUR/USD",
+      "title": "Fed holds rates, signals September cut",
+      "summary": "The Federal Reserve left rates unchanged but signaled a possible September cut as inflation cooled. Markets read the tone as dovish, pressuring the US dollar. EUR/USD ticked higher after the announcement.",
+      "result": "Buy",
+      "impact_level": "High",
+      "confidence": 0.74
+    }
+  },
+  {
+    "source": "ForexLive-CentralBanks",
+    "headline": "BoE holds bank rate, warns on persistent services inflation",
+    "link": "https://www.forexlive.com/news/boe-holds-example",
+    "published": "Fri, 08 Aug 2026 12:00:00 GMT",
+    "extraction_source": "jina_fallback",
+    "text": "The Bank of England held the bank rate steady...",
+    "analysis": {
+      "currency_pair": "GBP/USD",
+      "title": "BoE holds, flags services inflation",
+      "summary": "The Bank of England held rates but cautioned that services inflation remains sticky. The hawkish hold gave sterling modest support. Traders trimmed bets on near-term cuts.",
+      "result": "Neutral",
+      "impact_level": "Medium",
+      "confidence": 0.55
+    }
+  },
+  {
+    "source": "ForexLive",
+    "headline": "US non-farm payrolls turn negative, dollar drops sharply",
+    "link": "https://www.forexlive.com/news/nfp-negative-example",
+    "published": "Fri, 08 Aug 2026 13:30:00 GMT",
+    "extraction_source": "direct",
+    "text": "US non-farm payrolls unexpectedly fell...",
+    "analysis": {
+      "currency_pair": "USD/JPY",
+      "title": "NFP turns negative, USD sold",
+      "summary": "US non-farm payrolls unexpectedly contracted, a sharp miss versus consensus. The dollar sold off broadly as rate-cut expectations jumped. USD/JPY fell on the print.",
+      "result": "Sell",
+      "impact_level": "Very High",
+      "confidence": 0.82
+    }
+  },
+  {
+    "source": "ForexLive-Technical",
+    "headline": "AUD/USD braces for impact from China inflation report",
+    "link": "https://www.forexlive.com/news/audusd-china-example",
+    "published": "Fri, 08 Aug 2026 06:00:00 GMT",
+    "extraction_source": "rss_summary_only",
+    "text": "The Australian dollar is positioning ahead of China's CPI...",
+    "analysis": {
+      "currency_pair": "AUD/USD",
+      "title": "AUD/USD eyes China CPI",
+      "summary": "The Australian dollar is consolidating ahead of China's inflation data. A soft print could weigh on the risk-sensitive Aussie. Direction is data-dependent.",
+      "result": "Neutral",
+      "impact_level": "Low to Medium",
+      "confidence": 0.48
+    }
+  }
+]

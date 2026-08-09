@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FX News Analysis</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    margin: 0; background: #0f1115; color: #e6e6e6; line-height: 1.5;
+  }
+  header {
+    padding: 28px 32px; border-bottom: 1px solid #222;
+    display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+  }
+  header h1 { margin: 0; font-size: 22px; letter-spacing: .3px; }
+  header .gen { color: #888; font-size: 13px; }
+  .totals { display: flex; gap: 10px; padding: 20px 32px 4px; flex-wrap: wrap; }
+  .total { padding: 8px 14px; border-radius: 10px; font-size: 14px; font-weight: 600; color: #fff; }
+  .grid {
+    display: grid; gap: 16px; padding: 20px 32px 40px;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  }
+  .card {
+    background: #171a21; border-radius: 12px; padding: 16px 18px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.4);
+  }
+  .card-top { display: flex; align-items: center; justify-content: space-between; }
+  .pair { font-weight: 700; font-size: 15px; letter-spacing: .4px; }
+  .verdict { color: #fff; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 20px; }
+  .title { font-size: 15px; margin: 10px 0 6px; }
+  .title a { color: #cfe3ff; text-decoration: none; }
+  .title a:hover { text-decoration: underline; }
+  .summary { font-size: 13.5px; color: #c2c2c2; margin: 0 0 12px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { font-size: 11.5px; color: #cfcfcf; background: #232833; padding: 3px 9px; border-radius: 14px; }
+  .chip.src { color: #9ad; }
+  .chip.ext { color: #9a9; }
+  footer { padding: 20px 32px 40px; color: #666; font-size: 12px; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>FX News Analysis</h1>
+    <span class="gen">generated 2026-08-08 18:44 · 4 items</span>
+  </header>
+  <div class="totals">
+    <span class="total" style="background:#1a9850">Buy: 1</span>
+    <span class="total" style="background:#d73027">Sell: 1</span>
+    <span class="total" style="background:#8a8a8a">Neutral: 2</span>
+  </div>
+  <div class="grid">
+    
+        <div class="card" style="border-left:6px solid #1a9850">
+          <div class="card-top">
+            <span class="pair">EUR/USD</span>
+            <span class="verdict" style="background:#1a9850">Buy</span>
+          </div>
+          <h3 class="title"><a href="https://www.forexlive.com/news/fed-holds-rates-steady-example" target="_blank" rel="noopener">Fed holds rates, signals September cut</a></h3>
+          <p class="summary">The Federal Reserve left rates unchanged but signaled a possible September cut as inflation cooled. Markets read the tone as dovish, pressuring the US dollar. EUR/USD ticked higher after the announcement.</p>
+          <div class="meta">
+            <span class="chip">Impact: High</span>
+            <span class="chip">Confidence: 74%</span>
+            <span class="chip src">ForexLive</span>
+            <span class="chip ext">direct</span>
+          </div>
+        </div>
+
+        <div class="card" style="border-left:6px solid #8a8a8a">
+          <div class="card-top">
+            <span class="pair">GBP/USD</span>
+            <span class="verdict" style="background:#8a8a8a">Neutral</span>
+          </div>
+          <h3 class="title"><a href="https://www.forexlive.com/news/boe-holds-example" target="_blank" rel="noopener">BoE holds, flags services inflation</a></h3>
+          <p class="summary">The Bank of England held rates but cautioned that services inflation remains sticky. The hawkish hold gave sterling modest support. Traders trimmed bets on near-term cuts.</p>
+          <div class="meta">
+            <span class="chip">Impact: Medium</span>
+            <span class="chip">Confidence: 55%</span>
+            <span class="chip src">ForexLive-CentralBanks</span>
+            <span class="chip ext">jina_fallback</span>
+          </div>
+        </div>
+
+        <div class="card" style="border-left:6px solid #d73027">
+          <div class="card-top">
+            <span class="pair">USD/JPY</span>
+            <span class="verdict" style="background:#d73027">Sell</span>
+          </div>
+          <h3 class="title"><a href="https://www.forexlive.com/news/nfp-negative-example" target="_blank" rel="noopener">NFP turns negative, USD sold</a></h3>
+          <p class="summary">US non-farm payrolls unexpectedly contracted, a sharp miss versus consensus. The dollar sold off broadly as rate-cut expectations jumped. USD/JPY fell on the print.</p>
+          <div class="meta">
+            <span class="chip">Impact: Very High</span>
+            <span class="chip">Confidence: 82%</span>
+            <span class="chip src">ForexLive</span>
+            <span class="chip ext">direct</span>
+          </div>
+        </div>
+
+        <div class="card" style="border-left:6px solid #8a8a8a">
+          <div class="card-top">
+            <span class="pair">AUD/USD</span>
+            <span class="verdict" style="background:#8a8a8a">Neutral</span>
+          </div>
+          <h3 class="title"><a href="https://www.forexlive.com/news/audusd-china-example" target="_blank" rel="noopener">AUD/USD eyes China CPI</a></h3>
+          <p class="summary">The Australian dollar is consolidating ahead of China&#x27;s inflation data. A soft print could weigh on the risk-sensitive Aussie. Direction is data-dependent.</p>
+          <div class="meta">
+            <span class="chip">Impact: Low to Medium</span>
+            <span class="chip">Confidence: 48%</span>
+            <span class="chip src">ForexLive-Technical</span>
+            <span class="chip ext">rss_summary_only</span>
+          </div>
+        </div>
+  </div>
+  <footer>
+    Prototype output — verdicts are model-generated and unvalidated. Not trading advice.
+  </footer>
+</body>
+</html>
