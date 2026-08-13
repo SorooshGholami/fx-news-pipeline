@@ -1,0 +1,21 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# generated output
+*.json
+!sample_analyzed_news.json
+report*.html
+report*.png
+
+# os / editor
+.DS_Store
+.idea/
+.vscode/
