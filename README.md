@@ -157,4 +157,4 @@ any verdict:
 
 ## License
 
-MIT — see `LICENSE`.
+see `LICENSE`.
